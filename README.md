@@ -3,8 +3,11 @@
 Casks for my own Mac apps.
 
 ```bash
+brew trust --cask MESTE92/tap/rapid-file-creator
 brew install --cask MESTE92/tap/rapid-file-creator
 ```
+
+Homebrew installs from third-party taps only after you trust them. If your Homebrew does not know `brew trust`, leave the first line out.
 
 | Cask | What it is |
 |---|---|
